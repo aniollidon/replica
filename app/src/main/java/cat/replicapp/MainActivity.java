@@ -621,7 +621,7 @@ public class MainActivity extends Activity {
 
     private void stopCurrentLinePlayback() {
         playbackGeneration++;
-        autoPlaying = false;
+        setAutoPlaying(false);
         cancelPendingAdvance();
         releaseVoicePlayer();
     }
@@ -853,9 +853,14 @@ public class MainActivity extends Activity {
         return mode == Mode.SCRIPT_LISTEN || mode == Mode.LEARN_LISTEN;
     }
 
+    private void setAutoPlaying(boolean playing) {
+        autoPlaying = playing;
+        if (root != null) root.setKeepScreenOn(playing);
+    }
+
     private void startAutoPlayback() {
         if (!isAutoMode()) return;
-        autoPlaying = true;
+        setAutoPlaying(true);
         render();
         if (isMusicMode()) startMusic();
         playCurrentLine();
@@ -863,7 +868,7 @@ public class MainActivity extends Activity {
 
     private void pauseAutoPlayback() {
         if (!autoPlaying) return;
-        autoPlaying = false;
+        setAutoPlaying(false);
         if (pendingAdvance != null) {
             pendingAdvanceRemaining = Math.max(0, pendingAdvanceAt - SystemClock.uptimeMillis());
             handler.removeCallbacks(pendingAdvance);
@@ -884,7 +889,7 @@ public class MainActivity extends Activity {
     private void resumeAutoPlayback() {
         if (!isAutoMode()) return;
         if (autoPlaying) return;
-        autoPlaying = true;
+        setAutoPlaying(true);
         render();
         if (isMusicMode()) resumeMusic();
         if (pausedDuringAdvance) {
@@ -1046,7 +1051,7 @@ public class MainActivity extends Activity {
 
     private void advanceAutomatically() {
         if (index >= lines.size() - 1) {
-            autoPlaying = false;
+            setAutoPlaying(false);
             releaseVoicePlayer();
             releaseMusicPlayer();
             render();
@@ -1069,7 +1074,7 @@ public class MainActivity extends Activity {
 
     private void stopPlayback() {
         playbackGeneration++;
-        autoPlaying = false;
+        setAutoPlaying(false);
         cancelPendingAdvance();
         releaseVoicePlayer();
         releaseMusicPlayer();
