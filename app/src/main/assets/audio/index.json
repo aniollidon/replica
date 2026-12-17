@@ -1,0 +1,983 @@
+{
+  "script_sha256": "df102f7f527eb3e593a8e665dabb3bbb23e3e3b4d332b544315c7be0db259627",
+  "audio_sha256": "41dbc8134d8847ded7909776926ad9158158f46c5bed641441bae1024d8b2650",
+  "fragments": {
+    "stage-1": {
+      "id": "stage-1",
+      "line": 1,
+      "kind": "stage",
+      "text": "Un bosc vell, d'aires eternals, sota un cel estrellat. Al centre de l'escena, i cap al fons de la nit, hi ha assegut un capellà molt vell, abrigat amb una llarga capa negra. El cos i el cap, lleugerament decantats i mortalment immòbils, es recolzen en un tronc de roure, enorme i cavernós. La cara és d'una lividesa immutable, de cera; els llavis, entreoberts, són de color violeta; els ulls inexpressius i fixos, semblen, tanmateix, plens de dolor immemorial; els cabells, d'una blancor imposant, cauen a la cara del capellà, la qual és més illuminada que el bosc silenciós i llòbrec. Les mans, rigides i emmegrides, són arrapades a les cuixes. A la dreta sis vells, cecs, asseguts a pedres, soques i munts de fulles seques. A l'esquerra, i separades d'aquells per un arbre desarrelat, sis dones, igualment cegues, assegudes de cara als vells. N'hi ha tres que resen i es lamenten contínuament, en veu baixa. Una altra és molt vella. La cinquena, en una actitud de demència muda, té als genolls un infant adormit. La sisena és d'una joventut exultant, i una llarguíssima cabellera inunda tot el seu cos. Tant elles com els vells duen vestits amples, foscos i uniformats. La majoria s'estan amb els colzes als genolls i la cara entre les mans. Semblen haver perdut el costum de fer cap gest inútil i no reaccionen a les remors somortes i inquietants de l'illa. Són a l'ombra de teixos, desmais i xiprers. Prop del capellà hi ha una tofa de caramuixes malaltisses. És extremadament fosc tot i el clar de lluna que travessa dificultosament els fullatges.",
+      "start": 1.41,
+      "end": 16.609,
+      "file": "0001-acotacio.wav"
+    },
+    "1": {
+      "id": 1,
+      "line": 3,
+      "speaker": "PRIMER-CN",
+      "text": "No torna, encara?",
+      "kind": "dialogue",
+      "start": 52.787,
+      "end": 58,
+      "file": "0002-PRIMER-CN.wav"
+    },
+    "2": {
+      "id": 2,
+      "line": 4,
+      "speaker": "SEGON-CN",
+      "text": "M'heu despertat!",
+      "kind": "dialogue",
+      "start": 58,
+      "end": 60.842,
+      "file": "0003-SEGON-CN.wav"
+    },
+    "3": {
+      "id": 3,
+      "line": 5,
+      "speaker": "TERCER-CN",
+      "text": "Jo també dormia.",
+      "kind": "dialogue",
+      "start": 60.842,
+      "end": 63.616,
+      "file": "0004-TERCER-CN.wav"
+    },
+    "4": {
+      "id": 4,
+      "line": 6,
+      "speaker": "PRIMER-CN",
+      "text": "No torna, encara?",
+      "kind": "dialogue",
+      "start": 63.616,
+      "end": 66.513,
+      "file": "0005-PRIMER-CN.wav"
+    },
+    "5": {
+      "id": 5,
+      "line": 7,
+      "speaker": "SEGON-CN",
+      "text": "No sento que vingui ningú.",
+      "kind": "dialogue",
+      "start": 66.513,
+      "end": 69.391,
+      "file": "0006-SEGON-CN.wav"
+    },
+    "6": {
+      "id": 6,
+      "line": 8,
+      "speaker": "TERCER-CN",
+      "text": "Ja és hora d'anar a l'hospici.",
+      "kind": "dialogue",
+      "start": 69.391,
+      "end": 72.369,
+      "file": "0007-TERCER-CN.wav"
+    },
+    "7": {
+      "id": 7,
+      "line": 9,
+      "speaker": "PRIMER-CN",
+      "text": "Hauríem de saber on som.",
+      "kind": "dialogue",
+      "start": 72.369,
+      "end": 76.188,
+      "file": "0008-PRIMER-CN.wav"
+    },
+    "8": {
+      "id": 8,
+      "line": 10,
+      "speaker": "SEGON-CN",
+      "text": "Fa fred des que va marxar...",
+      "kind": "dialogue",
+      "start": 76.188,
+      "end": 79.246,
+      "file": "0009-SEGON-CN.wav"
+    },
+    "9": {
+      "id": 9,
+      "line": 11,
+      "speaker": "VELL",
+      "text": "Algú sap on som?",
+      "kind": "dialogue",
+      "start": 79.246,
+      "end": 81.598,
+      "file": "0010-VELL.wav"
+    },
+    "10": {
+      "id": 10,
+      "line": 12,
+      "speaker": "VELLA",
+      "text": "Hem caminat molta estona; devem ser lluny de l'hospici.",
+      "kind": "dialogue",
+      "start": 81.598,
+      "end": 85.868,
+      "file": "0011-VELLA.wav"
+    },
+    "11": {
+      "id": 11,
+      "line": 13,
+      "speaker": "PRIMER-CN",
+      "text": "Ah!, les dones són aquí al davant?",
+      "kind": "dialogue",
+      "start": 85.868,
+      "end": 89.038,
+      "file": "0012-PRIMER-CN.wav"
+    },
+    "12": {
+      "id": 12,
+      "line": 14,
+      "speaker": "VELLA",
+      "text": "Som assegudes davant vostre.",
+      "kind": "dialogue",
+      "start": 89.038,
+      "end": 91.036,
+      "file": "0013-VELLA.wav"
+    },
+    "13": {
+      "id": 13,
+      "line": 15,
+      "speaker": "PRIMER-CN",
+      "text": "Espereu, que m'acosto. (S'aixeca i tempteja.) On sou? Parleu!, que senti on sou!",
+      "kind": "dialogue",
+      "start": 91.036,
+      "end": 98.357,
+      "file": "0014-PRIMER-CN.wav"
+    },
+    "14": {
+      "id": 14,
+      "line": 16,
+      "speaker": "VELLA",
+      "text": "Aquí; assegudes a unes roques.",
+      "kind": "dialogue",
+      "start": 98.357,
+      "end": 101,
+      "file": "0015-VELLA.wav"
+    },
+    "15": {
+      "id": 15,
+      "line": 18,
+      "speaker": "PRIMER-CN",
+      "text": "Hi ha alguna cosa entre nosaltres...",
+      "kind": "dialogue",
+      "start": 104.036,
+      "end": 106.533,
+      "file": "0017-PRIMER-CN.wav"
+    },
+    "16": {
+      "id": 16,
+      "line": 19,
+      "speaker": "SEGON-CN",
+      "text": "Més val quedar-se al lloc!",
+      "kind": "dialogue",
+      "start": 106.548,
+      "end": 108.327,
+      "file": "0018-SEGON-CN.wav"
+    },
+    "17": {
+      "id": 17,
+      "line": 20,
+      "speaker": "TERCER-CN",
+      "text": "On sou assegudes? Voleu venir a la nostra banda?",
+      "kind": "dialogue",
+      "start": 108.287,
+      "end": 112.298,
+      "file": "0019-TERCER-CN.wav"
+    },
+    "18": {
+      "id": 18,
+      "line": 21,
+      "speaker": "VELLA",
+      "text": "No gosem aixecar-nos!",
+      "kind": "dialogue",
+      "start": 112.154,
+      "end": 114,
+      "file": "0020-VELLA.wav"
+    },
+    "19": {
+      "id": 19,
+      "line": 22,
+      "speaker": "TERCER-CN",
+      "text": "Per què ens ha separat?",
+      "kind": "dialogue",
+      "start": 116.246,
+      "end": 118.255,
+      "file": "0021-TERCER-CN.wav"
+    },
+    "20": {
+      "id": 20,
+      "line": 23,
+      "speaker": "PRIMER-CN",
+      "text": "Què remuguen les dones?",
+      "kind": "dialogue",
+      "start": 118.41,
+      "end": 120.584,
+      "file": "0022-PRIMER-CN.wav"
+    },
+    "21": {
+      "id": 21,
+      "line": 24,
+      "speaker": "SEGON-CN",
+      "text": "Són les tres velles que resen.",
+      "kind": "dialogue",
+      "start": 123.913,
+      "end": 126.956,
+      "file": "0023-SEGON-CN.wav"
+    },
+    "22": {
+      "id": 22,
+      "line": 25,
+      "speaker": "PRIMER-CN",
+      "text": "No és pas el moment de resar!",
+      "kind": "dialogue",
+      "start": 127.246,
+      "end": 129.313,
+      "file": "0024-PRIMER-CN.wav"
+    },
+    "23": {
+      "id": 23,
+      "line": 26,
+      "speaker": "SEGON-CN",
+      "text": "Ja resareu al dormitori!",
+      "kind": "dialogue",
+      "start": 129.623,
+      "end": 132.967,
+      "file": "0025-SEGON-CN.wav"
+    },
+    "24": {
+      "id": 24,
+      "line": 28,
+      "speaker": "TERCER-CN",
+      "text": "Voldria saber al costat de qui sec.",
+      "kind": "dialogue",
+      "start": 133.648,
+      "end": 136.253,
+      "file": "0027-TERCER-CN.wav"
+    },
+    "25": {
+      "id": 25,
+      "line": 29,
+      "speaker": "SEGON-CN",
+      "text": "Em sembla que jo estic prop de vós.",
+      "kind": "dialogue",
+      "start": 136.433,
+      "end": 138.686,
+      "file": "0028-SEGON-CN.wav"
+    },
+    "26": {
+      "id": 26,
+      "line": 31,
+      "speaker": "TERCER-CN",
+      "text": "No ens arribem a tocar!",
+      "kind": "dialogue",
+      "start": 140.806,
+      "end": 142.815,
+      "file": "0030-TERCER-CN.wav"
+    },
+    "27": {
+      "id": 27,
+      "line": 32,
+      "speaker": "PRIMER-CN",
+      "text": "Doncs no som lluny l'un de l'altre.",
+      "kind": "dialogue",
+      "start": 143.088,
+      "end": 147.602,
+      "file": "0031-PRIMER-CN.wav"
+    },
+    "28": {
+      "id": 28,
+      "line": 34,
+      "speaker": "SEGON-CN",
+      "text": "Fa un moment érem sis; els altres no els sento...",
+      "kind": "dialogue",
+      "start": 148.269,
+      "end": 151.685,
+      "file": "0033-SEGON-CN.wav"
+    },
+    "29": {
+      "id": 29,
+      "line": 35,
+      "speaker": "PRIMER-CN",
+      "text": "És veritat. Cal saber exactament... Demanem-ho a les dones... Encara sento resar les tres velles; que són juntes?",
+      "kind": "dialogue",
+      "start": 151.672,
+      "end": 168.046,
+      "file": "0034-PRIMER-CN.wav"
+    },
+    "30": {
+      "id": 30,
+      "line": 36,
+      "speaker": "VELLA",
+      "text": "Són assegudes al meu costat, en una roca.",
+      "kind": "dialogue",
+      "start": 168.046,
+      "end": 172.078,
+      "file": "0035-VELLA.wav"
+    },
+    "31": {
+      "id": 31,
+      "line": 37,
+      "speaker": "PRIMER-CN",
+      "text": "Jo sec en un munt de fulles seques!",
+      "kind": "dialogue",
+      "start": 172.078,
+      "end": 176.132,
+      "file": "0036-PRIMER-CN.wav"
+    },
+    "32": {
+      "id": 32,
+      "line": 38,
+      "speaker": "TERCER-CN",
+      "text": "I la cega bonica, on és?",
+      "kind": "dialogue",
+      "start": 176.132,
+      "end": 178.019,
+      "file": "0037-TERCER-CN.wav"
+    },
+    "33": {
+      "id": 33,
+      "line": 39,
+      "speaker": "VELLA",
+      "text": "És prop de les que resen.",
+      "kind": "dialogue",
+      "start": 178.214,
+      "end": 180.997,
+      "file": "0038-VELLA.wav"
+    },
+    "34": {
+      "id": 34,
+      "line": 40,
+      "speaker": "TERCER-CN",
+      "text": "Ja ho sabem quasi tot, doncs. Que xerrem una mica, tot esperant el capellà...?",
+      "kind": "dialogue",
+      "start": 190.433,
+      "end": 196.026,
+      "file": "0039-TERCER-CN.wav"
+    },
+    "35": {
+      "id": 35,
+      "line": 41,
+      "speaker": "VELLA",
+      "text": "Ens ha dit que l'esperéssim en silenci.",
+      "kind": "dialogue",
+      "start": 196.026,
+      "end": 198.507,
+      "file": "0040-VELLA.wav"
+    },
+    "36": {
+      "id": 36,
+      "line": 42,
+      "speaker": "TERCER-CN",
+      "text": "No som pas a cap església.",
+      "kind": "dialogue",
+      "start": 198.507,
+      "end": 200.219,
+      "file": "0041-TERCER-CN.wav"
+    },
+    "37": {
+      "id": 37,
+      "line": 43,
+      "speaker": "VELLA",
+      "text": "No ho sabem on som.",
+      "kind": "dialogue",
+      "start": 200.219,
+      "end": 202.221,
+      "file": "0042-VELLA.wav"
+    },
+    "38": {
+      "id": 38,
+      "line": 44,
+      "speaker": "TERCER-CN",
+      "text": "Quan no parlo tinc por.",
+      "kind": "dialogue",
+      "start": 204.156,
+      "end": 206.782,
+      "file": "0043-TERCER-CN.wav"
+    },
+    "39": {
+      "id": 39,
+      "line": 45,
+      "speaker": "SEGON-CN",
+      "text": "Sabeu on ha anat el capellà?",
+      "kind": "dialogue",
+      "start": 206.782,
+      "end": 209.955,
+      "file": "0044-SEGON-CN.wav"
+    },
+    "40": {
+      "id": 40,
+      "line": 46,
+      "speaker": "TERCER-CN",
+      "text": "Ens deixa sols massa estona.",
+      "kind": "dialogue",
+      "start": 209.56,
+      "end": 209.725,
+      "file": "0045-TERCER-CN.wav"
+    },
+    "41": {
+      "id": 41,
+      "line": 47,
+      "speaker": "SISÉ",
+      "text": "Es fa massa vell. Sembla que d'un temps ençà ja gairebé no hi veu. No ho vol reconèixer per por de perdre la feina, però sospito que no hi veu gaire. Necessitem un altre guia. Som massa colla, no ens fa prou cas... Allà només hi veuen les tres religioses i ell, i tots són més vells que nosaltres. Estic segur que ens ha extraviat i que busca el camí. On deu haver anat? No té dret a deixar-nos aquí...",
+      "kind": "dialogue",
+      "start": 209.955,
+      "end": 245.756,
+      "file": "0046-SISÉ.wav"
+    },
+    "42": {
+      "id": 42,
+      "line": 48,
+      "speaker": "VELL",
+      "text": "Ha anat molt lluny; m'ha semblat que parlava molt seriós a les dones.",
+      "kind": "dialogue",
+      "start": 245.756,
+      "end": 249.804,
+      "file": "0047-VELL.wav"
+    },
+    "43": {
+      "id": 43,
+      "line": 49,
+      "speaker": "SISÉ",
+      "text": "Només a les dones? És que no som ningú, nosaltres? Ens n'haurem de queixar, a la fi!",
+      "kind": "dialogue",
+      "start": 249.804,
+      "end": 256.129,
+      "file": "0048-SISÉ.wav"
+    },
+    "44": {
+      "id": 44,
+      "line": 50,
+      "speaker": "VELL",
+      "text": "I a qui us queixareu?",
+      "kind": "dialogue",
+      "start": 256.129,
+      "end": 258.097,
+      "file": "0049-VELL.wav"
+    },
+    "45": {
+      "id": 45,
+      "line": 51,
+      "speaker": "SISÉ",
+      "text": "Encara no ho sé; ja veurem, ja veurem. Però on deu haver anat? Ho pregunto a les dones.",
+      "kind": "dialogue",
+      "start": 258.097,
+      "end": 267.496,
+      "file": "0050-SISÉ.wav"
+    },
+    "46": {
+      "id": 46,
+      "line": 52,
+      "speaker": "VELLA",
+      "text": "Estava cansat d'haver caminat tant. A mi em sembla que s'ha assegut un moment entre nosaltres. Ja fa dies que està molt trist, i sembla sense forces. Té por, des que el metge és mort. Està sol. Gairebé ni parla. No sé què deu haver passat. Avui ha volgut sortir de totes totes. Ha dit que volia veure l'illa per darrera vegada, al ple del sol, abans de l'hivern. Diuen que l'hivern serà llarg i molt dur, i que les gelades ja baixen del nord. Estava molt inquiet. Les tempestes d'aquests dies passats han fet créixer els rius i tots els dics cruixen. També deia que la mar li feia por; es veu que s'abraona sense més ni més i que els penya-segats de l'illa ja no són tan alts. Ho va voler veure; però no ens n'ha contat res. I ara, ara jo diria que ha anat a buscar aigua i pa per la boja. Ha dit que li caldria anar molt lluny... Hem d'esperar.",
+      "kind": "dialogue",
+      "start": 267.496,
+      "end": 331.082,
+      "file": "0051-VELLA.wav"
+    },
+    "47": {
+      "id": 47,
+      "line": 53,
+      "speaker": "VELL",
+      "text": "A mi m'ha fet un petó quan marxava; m'ha agafat les mans, i les mans li tremolaven com si tingués por.",
+      "kind": "dialogue",
+      "start": 331.082,
+      "end": 337.326,
+      "file": "0052-VELL.wav"
+    },
+    "48": {
+      "id": 48,
+      "line": 54,
+      "speaker": "VELL",
+      "text": "Li he demanat què passava. M'ha dit que no ho sabia. M'ha dit que el regne dels vells potser ja s'havia acabat...",
+      "kind": "dialogue",
+      "start": 337.326,
+      "end": 345.622,
+      "file": "0053-VELL.wav"
+    },
+    "49": {
+      "id": 49,
+      "line": 55,
+      "speaker": "PRIMER-CN",
+      "text": "Què volia dir dient això?",
+      "kind": "dialogue",
+      "start": 346.777,
+      "end": 348.241,
+      "file": "0054-PRIMER-CN.wav"
+    },
+    "50": {
+      "id": 50,
+      "line": 56,
+      "speaker": "VELL",
+      "text": "No l'he entès. M'ha dit que anava cap al gran far.",
+      "kind": "dialogue",
+      "start": 348.412,
+      "end": 351.353,
+      "file": "0055-VELL.wav"
+    },
+    "51": {
+      "id": 51,
+      "line": 57,
+      "speaker": "SISÉ",
+      "text": "Que hi ha un far?",
+      "kind": "dialogue",
+      "start": 351.375,
+      "end": 352.982,
+      "file": "0056-SISÉ.wav"
+    },
+    "52": {
+      "id": 52,
+      "line": 58,
+      "speaker": "VELL",
+      "text": "Sí, al nord de l'illa. Em sembla que no en som gaire lluny. Segons ell d'aquí estant se'n pot veure el raig de llum, per entremig de les fulles. Mai no m'havia semblat tan trist com avui tot i que, des de fa dies, el sento plorar... No sé per què, però jo també he plorat. No l'he sentit marxar. No li he preguntat res més. He intuït que somreia, que tancava els ulls i que no tenia ganes de parlar...",
+      "kind": "dialogue",
+      "start": 352.685,
+      "end": 379.093,
+      "file": "0057-VELL.wav"
+    },
+    "53": {
+      "id": 53,
+      "line": 59,
+      "speaker": "PRIMER-CN",
+      "text": "No ens ha dit res de tot això!",
+      "kind": "dialogue",
+      "start": 379.093,
+      "end": 381.481,
+      "file": "0058-PRIMER-CN.wav"
+    },
+    "54": {
+      "id": 54,
+      "line": 60,
+      "speaker": "VELL",
+      "text": "Tampoc no l'escolteu quan parla...!",
+      "kind": "dialogue",
+      "start": 381.481,
+      "end": 383.433,
+      "file": "0059-VELL.wav"
+    },
+    "55": {
+      "id": 55,
+      "line": 61,
+      "speaker": "VELLA",
+      "text": "Sempre rondineu, quan parla...!",
+      "kind": "dialogue",
+      "start": 383.433,
+      "end": 385.469,
+      "file": "0060-VELLA.wav"
+    },
+    "56": {
+      "id": 56,
+      "line": 62,
+      "speaker": "SEGON-CN",
+      "text": "En anar-se'n només ha dit: «Bona nit».",
+      "kind": "dialogue",
+      "start": 385.469,
+      "end": 388.088,
+      "file": "0061-SEGON-CN.wav"
+    },
+    "57": {
+      "id": 57,
+      "line": 63,
+      "speaker": "TERCER-CN",
+      "text": "Deu ser ben tard, doncs...",
+      "kind": "dialogue",
+      "start": 387.949,
+      "end": 390.009,
+      "file": "0062-TERCER-CN.wav"
+    },
+    "58": {
+      "id": 58,
+      "line": 64,
+      "speaker": "SISÉ",
+      "text": "Ha dit dues o tres vegades «bona nit», talment com si anés a dormir. M'ha semblat que em mirava quan deia «bona nit, bona nit». La veu canvia si mires algú fixament.",
+      "kind": "dialogue",
+      "start": 389.926,
+      "end": 402.65,
+      "file": "0063-SISÉ.wav"
+    },
+    "59": {
+      "id": 59,
+      "line": 65,
+      "speaker": "SEGON-CN",
+      "text": "Tingueu pietat dels qui no hi veuen!",
+      "kind": "dialogue",
+      "start": 402.65,
+      "end": 405.556,
+      "file": "0064-SEGON-CN.wav"
+    },
+    "60": {
+      "id": 60,
+      "line": 66,
+      "speaker": "PRIMER-CN",
+      "text": "Calleu!, no és pas el moment de pidolar res!",
+      "kind": "dialogue",
+      "start": 405.556,
+      "end": 409.988,
+      "file": "0065-PRIMER-CN.wav"
+    },
+    "61": {
+      "id": 61,
+      "line": 67,
+      "speaker": "TERCER-CN",
+      "text": "On ha anat a buscar l'aigua i el pa?",
+      "kind": "dialogue",
+      "start": 409.988,
+      "end": 413.549,
+      "file": "0066-TERCER-CN.wav"
+    },
+    "62": {
+      "id": 62,
+      "line": 68,
+      "speaker": "VELLA",
+      "text": "Ha anat cap a la mar.",
+      "kind": "dialogue",
+      "start": 413.549,
+      "end": 416.03,
+      "file": "0067-VELLA.wav"
+    },
+    "63": {
+      "id": 63,
+      "line": 69,
+      "speaker": "SEGON-CN",
+      "text": "Que som prop de la mar?",
+      "kind": "dialogue",
+      "start": 416.03,
+      "end": 418.404,
+      "file": "0068-SEGON-CN.wav"
+    },
+    "64": {
+      "id": 64,
+      "line": 70,
+      "speaker": "VELLA",
+      "text": "Sí. Calleu un moment i la sentireu.",
+      "kind": "dialogue",
+      "start": 418.404,
+      "end": 422.101,
+      "file": "0069-VELLA.wav"
+    },
+    "65": {
+      "id": 65,
+      "line": 72,
+      "speaker": "SEGON-CN",
+      "text": "Només sento els precs de les velles.",
+      "kind": "dialogue",
+      "start": 422.101,
+      "end": 425.181,
+      "file": "0071-SEGON-CN.wav"
+    },
+    "66": {
+      "id": 66,
+      "line": 73,
+      "speaker": "VELLA",
+      "text": "Escolteu bé i la sentireu...",
+      "kind": "dialogue",
+      "start": 425.181,
+      "end": 428.616,
+      "file": "0072-VELLA.wav"
+    },
+    "67": {
+      "id": 67,
+      "line": 74,
+      "speaker": "SEGON-CN",
+      "text": "Sí, sento alguna cosa no gaire lluny de nosaltres...",
+      "kind": "dialogue",
+      "start": 428.616,
+      "end": 434.422,
+      "file": "0073-SEGON-CN.wav"
+    },
+    "68": {
+      "id": 68,
+      "line": 75,
+      "speaker": "VELL",
+      "text": "Estava adormida; sembla que es desvetlla.",
+      "kind": "dialogue",
+      "start": 433.923,
+      "end": 437.677,
+      "file": "0074-VELL.wav"
+    },
+    "69": {
+      "id": 69,
+      "line": 76,
+      "speaker": "PRIMER-CN",
+      "text": "És un error fer-nos venir aquí; no m'agrada sentir aquest soroll.",
+      "kind": "dialogue",
+      "start": 437.677,
+      "end": 442.349,
+      "file": "0075-PRIMER-CN.wav"
+    },
+    "70": {
+      "id": 70,
+      "line": 77,
+      "speaker": "VELL",
+      "text": "Sabeu prou bé que l'illa no és gran, i que sentim la mar des que deixem el tancat de l'hospici.",
+      "kind": "dialogue",
+      "start": 442.349,
+      "end": 448.431,
+      "file": "0076-VELL.wav"
+    },
+    "71": {
+      "id": 71,
+      "line": 78,
+      "speaker": "SEGON-CN",
+      "text": "No l'havia sentit mai.",
+      "kind": "dialogue",
+      "start": 448.431,
+      "end": 451.039,
+      "file": "0077-SEGON-CN.wav"
+    },
+    "72": {
+      "id": 72,
+      "line": 79,
+      "speaker": "TERCER-CN",
+      "text": "Sembla ben bé aquí mateix, avui; no m'agrada sentir-la de la vora.",
+      "kind": "dialogue",
+      "start": 451.039,
+      "end": 455.782,
+      "file": "0078-TERCER-CN.wav"
+    },
+    "73": {
+      "id": 73,
+      "line": 80,
+      "speaker": "SEGON-CN",
+      "text": "A mi tampoc; a més, nosaltres no demanem de sortir de l'hospici.",
+      "kind": "dialogue",
+      "start": 455.84,
+      "end": 459.7,
+      "file": "0079-SEGON-CN.wav"
+    },
+    "74": {
+      "id": 74,
+      "line": 81,
+      "speaker": "TERCER-CN",
+      "text": "No havíem vingut mai fins aquí; no té sentit haver-nos dut tan lluny.",
+      "kind": "dialogue",
+      "start": 459.797,
+      "end": 464,
+      "file": "0080-TERCER-CN.wav"
+    },
+    "75": {
+      "id": 75,
+      "line": 82,
+      "speaker": "VELLA",
+      "text": "Feia bon temps aquest matí; ha volgut que aprofitéssim els darrers dies de sol, abans de tancar-nos tot l'hivern a l'hospici.",
+      "kind": "dialogue",
+      "start": 465.127,
+      "end": 472.001,
+      "file": "0081-VELLA.wav"
+    },
+    "76": {
+      "id": 76,
+      "line": 83,
+      "speaker": "SISÉ",
+      "text": "M'estimo més quedar-me a l'hospici.",
+      "kind": "dialogue",
+      "start": 471.869,
+      "end": 474.384,
+      "file": "0082-SISÉ.wav"
+    },
+    "77": {
+      "id": 77,
+      "line": 84,
+      "speaker": "VELLA",
+      "text": "També deia que havíem de conèixer una mica la petita illa on ens estem. Ell mateix mai no l'ha resseguida del tot; hi ha una muntanya que no ha pujat ningú, valls on no agrada de davallar-hi i coves a les quals fins ara no s'hi ha entrat. Ha dit que no sempre hem d'esperar el sol sota les voltes del dormitori; ens volia dur prop de la mar, i ha acabat anant-hi sol.",
+      "kind": "dialogue",
+      "start": 474.384,
+      "end": 496.19,
+      "file": "0083-VELLA.wav"
+    },
+    "78": {
+      "id": 78,
+      "line": 85,
+      "speaker": "VELL",
+      "text": "Té raó; s'han de tenir ganes de viure.",
+      "kind": "dialogue",
+      "start": 496.19,
+      "end": 499.331,
+      "file": "0084-VELL.wav"
+    },
+    "79": {
+      "id": 79,
+      "line": 86,
+      "speaker": "PRIMER-CN",
+      "text": "No hi ha res per veure a fora!",
+      "kind": "dialogue",
+      "start": 499.331,
+      "end": 501.017,
+      "file": "0085-PRIMER-CN.wav"
+    },
+    "80": {
+      "id": 80,
+      "line": 87,
+      "speaker": "SEGON-CN",
+      "text": "Som al sol, ara?",
+      "kind": "dialogue",
+      "start": 502.084,
+      "end": 503.707,
+      "file": "0086-SEGON-CN.wav"
+    },
+    "81": {
+      "id": 81,
+      "line": 88,
+      "speaker": "SISÉ",
+      "text": "No ho crec; em sembla que és molt tard.",
+      "kind": "dialogue",
+      "start": 503.707,
+      "end": 506.699,
+      "file": "0087-SISÉ.wav"
+    },
+    "82": {
+      "id": 82,
+      "line": 89,
+      "speaker": "SEGON-CN",
+      "text": "Quina hora és?",
+      "kind": "dialogue",
+      "start": 506.725,
+      "end": 507.543,
+      "file": "0088-SEGON-CN.wav"
+    },
+    "83": {
+      "id": 83,
+      "line": 90,
+      "speaker": "PRIMER-CN I TERCER-CN",
+      "text": "No ho sé. Ningú no ho sap.",
+      "kind": "dialogue",
+      "start": 507.624,
+      "end": 511.164,
+      "file": "0089-PRIMER-CN_I_TERCER-CN.wav"
+    },
+    "84": {
+      "id": 84,
+      "line": 91,
+      "speaker": "SEGON-CN",
+      "text": "Que és clar, encara? (Al SISÈ CEC.) On sou? Vejam, vós que hi veieu una mica!",
+      "kind": "dialogue",
+      "start": 511.164,
+      "end": 518.613,
+      "file": "0090-SEGON-CN.wav"
+    },
+    "85": {
+      "id": 85,
+      "line": 92,
+      "speaker": "SISÉ",
+      "text": "Em sembla que és ben fosc; quan fa sol veig una ratlla blava a les parpelles; n'he vist una ja fa molt; ara no veig res.",
+      "kind": "dialogue",
+      "start": 518.613,
+      "end": 536.762,
+      "file": "0091-SISÉ.wav"
+    },
+    "86": {
+      "id": 86,
+      "line": 93,
+      "speaker": "PRIMER-CN",
+      "text": "Jo sé que és tard quan tinc gana, i tinc gana.",
+      "kind": "dialogue",
+      "start": 536.762,
+      "end": 540.573,
+      "file": "0092-PRIMER-CN.wav"
+    },
+    "87": {
+      "id": 87,
+      "line": 94,
+      "speaker": "TERCER-CN",
+      "text": "Però mireu el cel; potser hi veureu alguna cosa!",
+      "kind": "dialogue",
+      "start": 540.573,
+      "end": 544.433,
+      "file": "0093-TERCER-CN.wav"
+    },
+    "88": {
+      "id": 88,
+      "line": 96,
+      "speaker": "SISÉ",
+      "text": "No sé ni si som sota el cel.",
+      "kind": "dialogue",
+      "start": 544.433,
+      "end": 548.267,
+      "file": "0095-SISÉ.wav"
+    },
+    "89": {
+      "id": 89,
+      "line": 97,
+      "speaker": "PRIMER-CN",
+      "text": "La veu ressona com si fóssim a una cova.",
+      "kind": "dialogue",
+      "start": 548.267,
+      "end": 552.577,
+      "file": "0096-PRIMER-CN.wav"
+    },
+    "90": {
+      "id": 90,
+      "line": 98,
+      "speaker": "VELL",
+      "text": "A mi em sembla que ressona així perquè és la nit. Noto la fredor de la lluna a les mans.",
+      "kind": "dialogue",
+      "start": 552.577,
+      "end": 558.209,
+      "file": "0097-VELL.wav"
+    },
+    "91": {
+      "id": 91,
+      "line": 99,
+      "speaker": "VELLA",
+      "text": "Hi ha estrelles; les sento.",
+      "kind": "dialogue",
+      "start": 558.209,
+      "end": 561.46,
+      "file": "0098-VELLA.wav"
+    },
+    "92": {
+      "id": 92,
+      "line": 100,
+      "speaker": "VELL",
+      "text": "Jo també.",
+      "kind": "dialogue",
+      "start": 561.409,
+      "end": 562.421,
+      "file": "0099-VELL.wav"
+    },
+    "93": {
+      "id": 93,
+      "line": 101,
+      "speaker": "PRIMER-CN",
+      "text": "Jo no sento res.",
+      "kind": "dialogue",
+      "start": 562.481,
+      "end": 564.303,
+      "file": "0100-PRIMER-CN.wav"
+    },
+    "94": {
+      "id": 94,
+      "line": 102,
+      "speaker": "SEGON-CN",
+      "text": "Jo sento el nostre alè.",
+      "kind": "dialogue",
+      "start": 564.303,
+      "end": 566.675,
+      "file": "0101-SEGON-CN.wav"
+    },
+    "95": {
+      "id": 95,
+      "line": 103,
+      "speaker": "PRIMER-CN",
+      "text": "Mai no he sentit les estrelles.",
+      "kind": "dialogue",
+      "start": 568.857,
+      "end": 571.195,
+      "file": "0102-PRIMER-CN.wav"
+    },
+    "96": {
+      "id": 96,
+      "line": 104,
+      "speaker": "SEGON-CN I TERCER-CN",
+      "text": "Nosaltres tampoc.",
+      "kind": "dialogue",
+      "start": 571.195,
+      "end": 572.261333,
+      "file": "0103-SEGON-CN_I_TERCER-CN.wav"
+    }
+  },
+  "skipped": [
+    "stage-17",
+    "stage-27",
+    "stage-30",
+    "stage-33",
+    "stage-71",
+    "stage-95"
+  ]
+}
