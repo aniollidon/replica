@@ -12,6 +12,7 @@ import android.content.res.AssetFileDescriptor;
 import android.graphics.Color;
 import android.graphics.Typeface;
 import android.graphics.drawable.GradientDrawable;
+import android.media.MediaMetadataRetriever;
 import android.media.MediaPlayer;
 import android.os.Bundle;
 import android.os.Handler;
@@ -59,7 +60,6 @@ public class MainActivity extends Activity {
     private static final int BACKGROUND = 0xfff7f6f2;
     private static final Pattern WORD = Pattern.compile("\\S+");
     private static final long EMPTY_DIALOGUE_MS = 1000;
-    private static final long EMPTY_STAGE_DIRECTION_MS = 5000;
     private static final int[] COLORS = {
             0xff365b48, 0xff8b482b, 0xff315c78, 0xff804259,
             0xff725c19, 0xff5d4980, 0xff27655e, 0xff824541
@@ -88,6 +88,8 @@ public class MainActivity extends Activity {
         }
     }
 
+    private List<Work> works;
+    private Work work;
     private List<Script.Line> lines;
     private List<String> roles;
     private Map<Integer, AudioCue> audioCues;
@@ -102,6 +104,7 @@ public class MainActivity extends Activity {
     private boolean pausedDuringAdvance;
     private int pagePauseMs;
     private int rolePauseMs;
+    private int stageDurationMs;
     private int voiceVolume;
     private int musicVolume;
     private int previewVoiceVolume;
@@ -138,40 +141,152 @@ public class MainActivity extends Activity {
     public void onCreate(Bundle state) {
         super.onCreate(state);
         preferences = getSharedPreferences("reading", MODE_PRIVATE);
+        try {
+            works = readWorks();
+        } catch (IOException e) {
+            showStartupError("No s'ha pogut obrir la llista d'obres", e);
+            return;
+        }
+        AppUpdater.checkForUpdates(this);
+        Work current = findWork(preferences.getString("current_work", ""));
+        if (current == null) {
+            showWorkList();
+        } else {
+            openWork(current, state != null && state.getBoolean("revealed", false));
+        }
+    }
+
+    private List<Work> readWorks() throws IOException {
+        StringBuilder jsonText = new StringBuilder();
         try (InputStreamReader reader = new InputStreamReader(
-                getAssets().open("guio.txt"), StandardCharsets.UTF_8)) {
+                getAssets().open("works.json"), StandardCharsets.UTF_8)) {
+            char[] buffer = new char[4096];
+            int count;
+            while ((count = reader.read(buffer)) != -1) jsonText.append(buffer, 0, count);
+        }
+        return Work.parse(jsonText.toString(), path -> {
+            try (InputStream ignored = getAssets().open(path)) {
+                return true;
+            } catch (IOException e) {
+                return false;
+            }
+        });
+    }
+
+    private Work findWork(String id) {
+        for (Work candidate : works) {
+            if (candidate.id.equals(id)) return candidate;
+        }
+        return null;
+    }
+
+    private void showWorkList() {
+        stopPlayback();
+        Window window = getWindow();
+        window.setStatusBarColor(BACKGROUND);
+        window.setNavigationBarColor(BACKGROUND);
+        window.getDecorView().setSystemUiVisibility(
+                View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR | View.SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR);
+
+        LinearLayout screen = new LinearLayout(this);
+        screen.setOrientation(LinearLayout.VERTICAL);
+        screen.setPadding(dp(24), dp(18), dp(24), dp(18));
+        screen.setBackgroundColor(BACKGROUND);
+        TextView title = text("RÈPLICA", 14, INK);
+        title.setTypeface(Typeface.DEFAULT, Typeface.BOLD);
+        title.setLetterSpacing(0.16f);
+        screen.addView(title, new LinearLayout.LayoutParams(-1, dp(44)));
+        TextView prompt = text("Tria l'obra", 28, INK);
+        prompt.setTypeface(Typeface.create("serif", Typeface.NORMAL));
+        LinearLayout.LayoutParams promptParams = new LinearLayout.LayoutParams(-1, -2);
+        promptParams.topMargin = dp(18);
+        promptParams.bottomMargin = dp(18);
+        screen.addView(prompt, promptParams);
+
+        String lastWork = preferences.getString("current_work", "");
+        for (Work candidate : works) {
+            Button button = new Button(this);
+            button.setAllCaps(false);
+            button.setTextSize(16);
+            button.setGravity(Gravity.START | Gravity.CENTER_VERTICAL);
+            button.setPadding(dp(18), dp(10), dp(18), dp(10));
+            boolean last = candidate.id.equals(lastWork);
+            button.setTextColor(last ? Color.WHITE : INK);
+            button.setBackground(last ? pill(0xff526a5b, 0xff526a5b) : pill(0x55ffffff, 0x33818b82));
+            button.setText(candidate.title + "\n"
+                    + (candidate.hasAudio ? "Amb àudio" : "Sense àudio"));
+            button.setOnClickListener(v -> {
+                preferences.edit().putString("current_work", candidate.id).apply();
+                openWork(candidate, false);
+            });
+            LinearLayout.LayoutParams params = new LinearLayout.LayoutParams(-1, -2);
+            params.bottomMargin = dp(12);
+            screen.addView(button, params);
+        }
+        ScrollView scrollView = new ScrollView(this);
+        scrollView.setBackgroundColor(BACKGROUND);
+        scrollView.setFillViewport(true);
+        scrollView.addView(screen);
+        setContentView(scrollView);
+        root = null;
+    }
+
+    private void openWork(Work selected, boolean wasRevealed) {
+        stopPlayback();
+        work = selected;
+        try (InputStreamReader reader = new InputStreamReader(
+                getAssets().open(work.scriptPath()), StandardCharsets.UTF_8)) {
             lines = Script.read(reader);
             audioCues = readAudioIndex();
         } catch (IOException e) {
             showStartupError("No s'ha pogut obrir el guió o els àudios", e);
             return;
         }
+        migrateLegacyPreferences();
         roles = Script.roles(lines);
-        role = preferences.getString("role", "");
+        role = preferences.getString(work.key("role"), "");
         if (!roles.contains(role)) role = "";
         mode = readMode();
-        pagePauseMs = preferences.getInt("page_pause_ms", 500);
-        rolePauseMs = preferences.getInt("role_pause_ms", 1500);
+        if (!canUse(mode)) mode = Mode.LEARN_READ;
+        PlaybackTiming timing = PlaybackTiming.load(work.id, preferences::getInt);
+        pagePauseMs = timing.pagePauseMs;
+        rolePauseMs = timing.rolePauseMs;
+        stageDurationMs = timing.stageDurationMs;
         alwaysVisible = preferences.getBoolean("always_visible", false);
         loadVolumeSettings();
-
-        int savedIndex = Math.max(0, preferences.getInt("index", 0));
-        if (preferences.getInt("script_format_version", 1) < 2) {
-            index = preferences.contains("index")
-                    ? Script.migrateDialogueIndex(lines, savedIndex) : 0;
-            preferences.edit().putInt("index", index).putInt("script_format_version", 2).apply();
-        } else {
-            index = Math.min(savedIndex, lines.size() - 1);
-        }
-        if (state != null) revealed = state.getBoolean("revealed", false);
+        index = Math.min(Math.max(0, preferences.getInt(work.key("index"), 0)), lines.size() - 1);
+        revealed = wasRevealed;
+        musicPositionMs = 0;
+        musicResumePending = false;
         buildUi();
         render();
-        AppUpdater.checkForUpdates(this);
         if (role.isEmpty() && !roles.isEmpty()) {
             showSettings();
         } else if (isAutoMode()) {
             startAutoPlayback();
         }
+    }
+
+    // L'estat desat abans de suportar diverses obres pertany a "Els cecs".
+    private void migrateLegacyPreferences() {
+        if (!"cecs".equals(work.id) || preferences.contains(work.key("index"))
+                || preferences.contains(work.key("role"))
+                || !(preferences.contains("index") || preferences.contains("role"))) {
+            return;
+        }
+        int legacyIndex = Math.max(0, preferences.getInt("index", 0));
+        if (preferences.getInt("script_format_version", 1) < 2) {
+            legacyIndex = preferences.contains("index")
+                    ? Script.migrateDialogueIndex(lines, legacyIndex) : 0;
+        }
+        preferences.edit()
+                .putInt(work.key("index"), Math.min(legacyIndex, lines.size() - 1))
+                .putString(work.key("role"), preferences.getString("role", ""))
+                .apply();
+    }
+
+    private boolean canUse(Mode candidate) {
+        return work.hasAudio || !isAutoMode(candidate);
     }
 
     private void showStartupError(String title, IOException error) {
@@ -184,9 +299,10 @@ public class MainActivity extends Activity {
     }
 
     private Map<Integer, AudioCue> readAudioIndex() throws IOException {
+        if (!work.hasAudio) return new HashMap<>();
         StringBuilder jsonText = new StringBuilder();
         try (InputStreamReader reader = new InputStreamReader(
-                getAssets().open("audio/index.json"), StandardCharsets.UTF_8)) {
+                getAssets().open(work.audioIndexPath()), StandardCharsets.UTF_8)) {
             char[] buffer = new char[4096];
             int count;
             while ((count = reader.read(buffer)) != -1) jsonText.append(buffer, 0, count);
@@ -213,14 +329,16 @@ public class MainActivity extends Activity {
                         && (!"dialogue".equals(kind)
                         || !line.speaker.equals(fragment.getString("speaker"))))
                         || file.contains("/") || file.contains("\\")
-                        || !file.toLowerCase(Locale.ROOT).endsWith(".wav")
+                        || !(file.toLowerCase(Locale.ROOT).endsWith(".wav")
+                        || file.toLowerCase(Locale.ROOT).endsWith(".mp3"))
                         || Double.isNaN(start) || Double.isInfinite(start)
                         || Double.isNaN(end) || Double.isInfinite(end) || end <= start
                         || cues.containsKey(sourceLine)) {
                     throw new IOException("L'índex d'àudio no correspon al guió (línia "
                             + sourceLine + ").");
                 }
-                long durationMs = readWaveDurationMs(file);
+                long durationMs = file.toLowerCase(Locale.ROOT).endsWith(".wav")
+                        ? readWaveDurationMs(file) : readMediaDurationMs(file);
                 if (durationMs <= 0) {
                     throw new IOException("El fragment d'àudio és buit: " + file);
                 }
@@ -232,8 +350,23 @@ public class MainActivity extends Activity {
         return cues;
     }
 
+    private long readMediaDurationMs(String file) throws IOException {
+        MediaMetadataRetriever retriever = new MediaMetadataRetriever();
+        try (AssetFileDescriptor asset = getAssets().openFd(work.audioPath(file))) {
+            retriever.setDataSource(asset.getFileDescriptor(), asset.getStartOffset(),
+                    asset.getLength());
+            String duration = retriever.extractMetadata(MediaMetadataRetriever.METADATA_KEY_DURATION);
+            if (duration == null) throw new IOException("Falta la durada del fragment: " + file);
+            return Long.parseLong(duration);
+        } catch (IllegalArgumentException | IllegalStateException e) {
+            throw new IOException("El fragment d'àudio no és vàlid: " + file, e);
+        } finally {
+            retriever.release();
+        }
+    }
+
     private long readWaveDurationMs(String file) throws IOException {
-        try (AssetFileDescriptor asset = getAssets().openFd("audio/" + file);
+        try (AssetFileDescriptor asset = getAssets().openFd(work.audioPath(file));
              InputStream input = asset.createInputStream()) {
             byte[] riffHeader = new byte[12];
             readFully(input, riffHeader);
@@ -411,7 +544,7 @@ public class MainActivity extends Activity {
 
         LinearLayout progressRow = row();
         progressRow.setPadding(0, dp(22), 0, dp(10));
-        TextView progressLabel = text("ELS CECS - adaptació", 11, MUTED);
+        TextView progressLabel = text(work.title.toUpperCase(Locale.ROOT), 11, MUTED);
         progressLabel.setTypeface(Typeface.DEFAULT, Typeface.BOLD);
         progressLabel.setLetterSpacing(0.12f);
         progressRow.addView(progressLabel, new LinearLayout.LayoutParams(0, dp(24), 1));
@@ -613,7 +746,7 @@ public class MainActivity extends Activity {
         if (next == 0 && isMusicMode()) restartMusicAtBeginning();
         index = next;
         revealed = false;
-        preferences.edit().putInt("index", index).apply();
+        preferences.edit().putInt(work.key("index"), index).apply();
         render();
         scroll.scrollTo(0, 0);
         if (resume && isAutoMode()) startAutoPlayback();
@@ -646,6 +779,12 @@ public class MainActivity extends Activity {
         settings.setPadding(dp(22), dp(8), dp(22), dp(8));
         scrollView.addView(settings);
 
+        addSection(settings, "OBRA");
+        Button changeWork = new Button(this);
+        changeWork.setAllCaps(false);
+        changeWork.setText(work.title + " · canvia d'obra");
+        settings.addView(changeWork);
+
         addSection(settings, "EL MEU PERSONATGE");
         Spinner roleSpinner = new Spinner(this);
         ArrayAdapter<String> roleAdapter = new ArrayAdapter<>(this,
@@ -661,19 +800,22 @@ public class MainActivity extends Activity {
         for (Mode option : Mode.values()) {
             RadioButton radio = new RadioButton(this);
             radio.setId(View.generateViewId());
-            radio.setText(option.label);
-            radio.setTextColor(INK);
+            radio.setText(canUse(option) ? option.label : option.label + " (sense àudio)");
+            radio.setTextColor(canUse(option) ? INK : MUTED);
+            radio.setEnabled(canUse(option));
             modeButtons[option.ordinal()] = radio;
             modeGroup.addView(radio);
             if (option == mode) modeGroup.check(radio.getId());
         }
         settings.addView(modeGroup);
 
-        addSection(settings, "TEMPS ADDICIONAL");
+        addSection(settings, "TEMPS DE REPRODUCCIÓ");
         SeekBar pagePause = addValueControl(settings, "Entre diàlegs (segons)",
                 pagePauseMs / 250, 40, value -> formatSeconds(value * 250));
         SeekBar rolePause = addValueControl(settings, "Abans del meu personatge (segons)",
                 rolePauseMs / 250, 40, value -> formatSeconds(value * 250));
+        SeekBar stageDuration = addValueControl(settings, "Acotacions sense àudio (segons)",
+                stageDurationMs / 250, 40, value -> formatSeconds(value * 250));
 
         addSection(settings, "VISIBILITAT I VOLUM");
         Switch visibleSwitch = new Switch(this);
@@ -683,28 +825,36 @@ public class MainActivity extends Activity {
         settings.addView(visibleSwitch);
         SeekBar voiceLevel = addValueControl(settings, "Volum de les veus",
                 voiceVolume, 100, this::formatVolume, this::previewVoiceVolume);
-        SeekBar musicLevel = addValueControl(settings, "Volum de la música de fons",
-                musicVolume, 100, this::formatVolume, this::previewMusicVolume);
+        SeekBar musicLevel = work.hasBackgroundMusic
+                ? addValueControl(settings, "Volum de la música de fons",
+                musicVolume, 100, this::formatVolume, this::previewMusicVolume) : null;
 
+        Runnable saveSettings = () -> {
+            Mode selectedMode = mode;
+            for (Mode option : Mode.values()) {
+                if (modeButtons[option.ordinal()].isChecked()) selectedMode = option;
+            }
+            String selectedRole = roles.isEmpty() ? "" :
+                    roles.get(roleSpinner.getSelectedItemPosition());
+            settingsSaved[0] = true;
+            volumePreviewActive = false;
+            applySettings(selectedRole, selectedMode,
+                    pagePause.getProgress() * 250, rolePause.getProgress() * 250,
+                    stageDuration.getProgress() * 250, visibleSwitch.isChecked(),
+                    voiceLevel.getProgress(),
+                    musicLevel == null ? musicVolume : musicLevel.getProgress());
+        };
         AlertDialog dialog = new AlertDialog.Builder(this)
                 .setTitle("Configuració")
                 .setView(scrollView)
                 .setNegativeButton("Cancel·la", null)
-                .setPositiveButton("Desa", (d, which) -> {
-                    Mode selectedMode = mode;
-                    for (Mode option : Mode.values()) {
-                        if (modeButtons[option.ordinal()].isChecked()) selectedMode = option;
-                    }
-                    String selectedRole = roles.isEmpty() ? "" :
-                            roles.get(roleSpinner.getSelectedItemPosition());
-                    settingsSaved[0] = true;
-                    volumePreviewActive = false;
-                    applySettings(selectedRole, selectedMode,
-                            pagePause.getProgress() * 250, rolePause.getProgress() * 250,
-                            visibleSwitch.isChecked(), voiceLevel.getProgress(),
-                            musicLevel.getProgress());
-                })
+                .setPositiveButton("Desa", (d, which) -> saveSettings.run())
                 .create();
+        changeWork.setOnClickListener(v -> {
+            saveSettings.run();
+            dialog.dismiss();
+            showWorkList();
+        });
         dialog.setOnDismissListener(d -> {
             if (settingsSaved[0]) return;
             volumePreviewActive = false;
@@ -813,7 +963,7 @@ public class MainActivity extends Activity {
     }
 
     private void applySettings(String selectedRole, Mode selectedMode, int newPagePauseMs,
-                               int newRolePauseMs, boolean newAlwaysVisible,
+                               int newRolePauseMs, int newStageDurationMs, boolean newAlwaysVisible,
                                int newVoiceVolume, int newMusicVolume) {
         boolean restart = !role.equals(selectedRole) || mode != selectedMode;
         boolean continuePlayback = autoPlaying
@@ -824,14 +974,16 @@ public class MainActivity extends Activity {
         mode = selectedMode;
         pagePauseMs = newPagePauseMs;
         rolePauseMs = newRolePauseMs;
+        stageDurationMs = newStageDurationMs;
         alwaysVisible = newAlwaysVisible;
         voiceVolume = newVoiceVolume;
         musicVolume = newMusicVolume;
         preferences.edit()
-                .putString("role", role)
+                .putString(work.key("role"), role)
                 .putString("mode", mode.name())
-                .putInt("page_pause_ms", pagePauseMs)
-                .putInt("role_pause_ms", rolePauseMs)
+                .putInt(work.key("page_pause_ms"), pagePauseMs)
+                .putInt(work.key("role_pause_ms"), rolePauseMs)
+                .putInt(work.key("stage_duration_ms"), stageDurationMs)
                 .putBoolean("always_visible", alwaysVisible)
                 .putInt("voice_volume", voiceVolume)
                 .putInt("music_volume", musicVolume)
@@ -850,7 +1002,7 @@ public class MainActivity extends Activity {
     }
 
     private boolean isMusicMode() {
-        return mode == Mode.SCRIPT_LISTEN || mode == Mode.LEARN_LISTEN;
+        return work.hasBackgroundMusic && isAutoMode();
     }
 
     private void setAutoPlaying(boolean playing) {
@@ -917,7 +1069,7 @@ public class MainActivity extends Activity {
             scheduleAdvance(wait);
         } else if (cue == null) {
             long blankDuration = line.isStageDirection()
-                    ? EMPTY_STAGE_DIRECTION_MS : EMPTY_DIALOGUE_MS;
+                    ? stageDurationMs : EMPTY_DIALOGUE_MS;
             scheduleAdvance(blankDuration + pagePauseMs);
         } else {
             startVoice(cue, playbackGeneration);
@@ -930,7 +1082,7 @@ public class MainActivity extends Activity {
             voicePlayer = player;
             voicePrepared = false;
             player.setAudioStreamType(android.media.AudioManager.STREAM_MUSIC);
-            try (AssetFileDescriptor asset = getAssets().openFd("audio/" + cue.file)) {
+            try (AssetFileDescriptor asset = getAssets().openFd(work.audioPath(cue.file))) {
                 player.setDataSource(asset.getFileDescriptor(),
                         asset.getStartOffset(), asset.getLength());
             }
@@ -1059,7 +1211,7 @@ public class MainActivity extends Activity {
         }
         index++;
         revealed = false;
-        preferences.edit().putInt("index", index).apply();
+        preferences.edit().putInt(work.key("index"), index).apply();
         render();
         scroll.scrollTo(0, 0);
         playCurrentLine();

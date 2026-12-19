@@ -1,0 +1,6 @@
+{
+  "works": [
+    {"id": "cecs", "title": "Els cecs (adaptació)", "backgroundMusic": true},
+    {"id": "fairfly", "title": "FairFly (adaptació)"}
+  ]
+}

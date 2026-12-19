@@ -11,7 +11,8 @@ import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
 final class Script {
-    private static final Pattern LINE = Pattern.compile("^([\\p{Lu}\\p{M}0-9 -]+):\\s*(.+)$");
+    private static final Pattern LINE = Pattern.compile(
+            "^([\\p{Lu}\\p{M}0-9 -]+?)\\s*(\\([^)]*\\))?:\\s*(.+)$");
 
     static final class Line {
         final int sourceLine;
@@ -48,7 +49,9 @@ final class Script {
             if (raw.isEmpty()) continue;
             Matcher match = LINE.matcher(raw);
             if (match.matches()) {
-                lines.add(new Line(sourceLine, match.group(1).trim(), match.group(2).trim()));
+                String direction = match.group(2) == null ? "" : match.group(2) + " ";
+                lines.add(new Line(sourceLine, match.group(1).trim(),
+                        direction + match.group(3).trim()));
             } else {
                 lines.add(new Line(sourceLine, "", raw));
             }

@@ -1,0 +1,1174 @@
+{
+  "fragments": {
+    "1": {
+      "id": 1,
+      "line": 1,
+      "speaker": "MARTA",
+      "text": "Us sembla bé que ens concentrem en el problema que tenim ara i deixem el canvi climàtic per a després de sopar?",
+      "kind": "dialogue",
+      "start": 0.0,
+      "end": 5.68,
+      "file": "1_Chapter_1.mp3"
+    },
+    "2": {
+      "id": 2,
+      "line": 2,
+      "speaker": "PERE",
+      "text": "Va, sí.",
+      "kind": "dialogue",
+      "start": 6.168,
+      "end": 7.5280000000000005,
+      "file": "2_Chapter_1.mp3"
+    },
+    "3": {
+      "id": 3,
+      "line": 3,
+      "speaker": "SANTI",
+      "text": "Sempre diem el mateix i, al final, mai acabem parlant del canvi climàtic.",
+      "kind": "dialogue",
+      "start": 7.947,
+      "end": 12.907,
+      "file": "3_Chapter_1.mp3"
+    },
+    "4": {
+      "id": 4,
+      "line": 4,
+      "speaker": "MARTA",
+      "text": "Nois, va, ara de debò, què voleu fer?",
+      "kind": "dialogue",
+      "start": 13.253,
+      "end": 16.613,
+      "file": "4_Chapter_1.mp3"
+    },
+    "5": {
+      "id": 5,
+      "line": 5,
+      "speaker": "IRENE",
+      "text": "És que ho hauríem de fer nosaltres.",
+      "kind": "dialogue",
+      "start": 17.122,
+      "end": 20.162,
+      "file": "5_Chapter_1.mp3"
+    },
+    "6": {
+      "id": 6,
+      "line": 6,
+      "speaker": "MARTA",
+      "text": "Què hauríem de fer?",
+      "kind": "dialogue",
+      "start": 20.599,
+      "end": 22.199,
+      "file": "6_Chapter_1.mp3"
+    },
+    "7": {
+      "id": 7,
+      "line": 7,
+      "speaker": "IRENE",
+      "text": "Si no els necessitem, si ells ens necessiten més del que nosaltres els necessitem a ells... Per què no deixem de jugar al seu joc i... ho fem nosaltres?",
+      "kind": "dialogue",
+      "start": 22.692,
+      "end": 32.452,
+      "file": "7_Chapter_1.mp3"
+    },
+    "8": {
+      "id": 8,
+      "line": 8,
+      "speaker": "SANTI",
+      "text": "Fem el què, la nostra empresa d'alimentació infantil?",
+      "kind": "dialogue",
+      "start": 32.961,
+      "end": 36.001,
+      "file": "8_Chapter_1.mp3"
+    },
+    "9": {
+      "id": 9,
+      "line": 9,
+      "speaker": "PERE",
+      "text": "Això és canviar el món per a tu?",
+      "kind": "dialogue",
+      "start": 36.491,
+      "end": 38.091,
+      "file": "9_Chapter_1.mp3"
+    },
+    "10": {
+      "id": 10,
+      "line": 10,
+      "speaker": "MARTA",
+      "text": "Va, si us plau...",
+      "kind": "dialogue",
+      "start": 38.453,
+      "end": 40.373,
+      "file": "10_Chapter_1.mp3"
+    },
+    "11": {
+      "id": 11,
+      "line": 11,
+      "speaker": "IRENE",
+      "text": "No caldria que fos una empresa-empresa.",
+      "kind": "dialogue",
+      "start": 40.833,
+      "end": 43.633,
+      "file": "11_Chapter_1.mp3"
+    },
+    "12": {
+      "id": 12,
+      "line": 12,
+      "speaker": "MARTA",
+      "text": "De debò, nois...",
+      "kind": "dialogue",
+      "start": 44.049,
+      "end": 46.049,
+      "file": "12_Chapter_1.mp3"
+    },
+    "13": {
+      "id": 13,
+      "line": 13,
+      "speaker": "IRENE",
+      "text": "Podria ser una cosa...",
+      "kind": "dialogue",
+      "start": 46.482,
+      "end": 48.482,
+      "file": "13_Chapter_1.mp3"
+    },
+    "14": {
+      "id": 14,
+      "line": 14,
+      "speaker": "SANTI",
+      "text": "Un moment. Ho estàs dient de debò?",
+      "kind": "dialogue",
+      "start": 48.941,
+      "end": 51.101,
+      "file": "14_Chapter_1.mp3"
+    },
+    "15": {
+      "id": 15,
+      "line": 15,
+      "speaker": "MARTA",
+      "text": "No ho està dient de debò...",
+      "kind": "dialogue",
+      "start": 51.504,
+      "end": 53.504,
+      "file": "15_Chapter_1.mp3"
+    },
+    "16": {
+      "id": 16,
+      "line": 16,
+      "speaker": "SANTI",
+      "text": "(a MARTA) Deixa-la parlar.",
+      "kind": "dialogue",
+      "start": 54.015,
+      "end": 55.055,
+      "file": "16_Chapter_1.mp3"
+    },
+    "17": {
+      "id": 17,
+      "line": 17,
+      "speaker": "IRENE",
+      "text": "Ho estic... imaginant. Una cosa molt més senzilla: nosaltres quatre, amb una producció molt limitada, però especial.",
+      "kind": "dialogue",
+      "start": 55.481,
+      "end": 64.521,
+      "file": "17_Chapter_1.mp3"
+    },
+    "18": {
+      "id": 18,
+      "line": 18,
+      "speaker": "SANTI",
+      "text": "En plan farinetes artesanes.",
+      "kind": "dialogue",
+      "start": 64.94,
+      "end": 67.02,
+      "file": "18_Chapter_1.mp3"
+    },
+    "19": {
+      "id": 19,
+      "line": 19,
+      "speaker": "IRENE",
+      "text": "Sí...",
+      "kind": "dialogue",
+      "start": 67.425,
+      "end": 68.705,
+      "file": "19_Chapter_1.mp3"
+    },
+    "20": {
+      "id": 20,
+      "line": 20,
+      "speaker": "PERE",
+      "text": "Ja n'hi ha moltes, de farinetes artesanes...",
+      "kind": "dialogue",
+      "start": 69.152,
+      "end": 72.272,
+      "file": "20_Chapter_1.mp3"
+    },
+    "21": {
+      "id": 21,
+      "line": 21,
+      "speaker": "IRENE",
+      "text": "Ja ho sé.",
+      "kind": "dialogue",
+      "start": 72.76,
+      "end": 73.64,
+      "file": "21_Chapter_1.mp3"
+    },
+    "22": {
+      "id": 22,
+      "line": 22,
+      "speaker": "MARTA",
+      "text": "Hi ha farinetes artesanes, farinetes ecològiques, farinetes... do it yourself...",
+      "kind": "dialogue",
+      "start": 74.174,
+      "end": 80.494,
+      "file": "22_Chapter_1.mp3"
+    },
+    "23": {
+      "id": 23,
+      "line": 23,
+      "speaker": "PERE",
+      "text": "El que passa és que la majoria es mengen els mocs.",
+      "kind": "dialogue",
+      "start": 80.969,
+      "end": 83.849,
+      "file": "23_Chapter_1.mp3"
+    },
+    "24": {
+      "id": 24,
+      "line": 24,
+      "speaker": "MARTA",
+      "text": "Les despeses de producció són... absurdes. Per què et penses que Domènech-Garau se n'està anant a la merda? Les matèries primeres són cada vegada més cares i les empreses petites no poden assumir el sobrecost.",
+      "kind": "dialogue",
+      "start": 84.237,
+      "end": 96.557,
+      "file": "24_Chapter_1.mp3"
+    },
+    "25": {
+      "id": 25,
+      "line": 25,
+      "speaker": "SANTI",
+      "text": "Canvi climàtic.",
+      "kind": "dialogue",
+      "start": 97.066,
+      "end": 98.426,
+      "file": "25_Chapter_1.mp3"
+    },
+    "26": {
+      "id": 26,
+      "line": 26,
+      "speaker": "IRENE",
+      "text": "Ja. Però... imaginem-nos... que la matèria primera és una altra cosa.",
+      "kind": "dialogue",
+      "start": 98.976,
+      "end": 104.736,
+      "file": "26_Chapter_1.mp3"
+    },
+    "27": {
+      "id": 27,
+      "line": 27,
+      "speaker": "MARTA",
+      "text": "Una altra cosa com què?",
+      "kind": "dialogue",
+      "start": 105.17,
+      "end": 107.25,
+      "file": "27_Chapter_1.mp3"
+    },
+    "28": {
+      "id": 28,
+      "line": 28,
+      "speaker": "IRENE",
+      "text": "Una cosa diferent.",
+      "kind": "dialogue",
+      "start": 107.681,
+      "end": 111.041,
+      "file": "28_Chapter_1.mp3"
+    },
+    "29": {
+      "id": 29,
+      "line": 30,
+      "speaker": "IRENE",
+      "text": "Larves de mosca.",
+      "kind": "dialogue",
+      "start": 111.472,
+      "end": 113.552,
+      "file": "29_Chapter_1.mp3"
+    },
+    "30": {
+      "id": 30,
+      "line": 32,
+      "speaker": "MARTA",
+      "text": "Com?",
+      "kind": "dialogue",
+      "start": 113.905,
+      "end": 114.625,
+      "file": "30_Chapter_1.mp3"
+    },
+    "31": {
+      "id": 31,
+      "line": 33,
+      "speaker": "PERE",
+      "text": "Irene, no...",
+      "kind": "dialogue",
+      "start": 115.058,
+      "end": 117.218,
+      "file": "31_Chapter_1.mp3"
+    },
+    "32": {
+      "id": 32,
+      "line": 34,
+      "speaker": "SANTI",
+      "text": "Has dit...? Què has dit?",
+      "kind": "dialogue",
+      "start": 117.726,
+      "end": 120.206,
+      "file": "32_Chapter_1.mp3"
+    },
+    "33": {
+      "id": 33,
+      "line": 35,
+      "speaker": "IRENE",
+      "text": "(a PERE) Imagina-t'ho!",
+      "kind": "dialogue",
+      "start": 120.681,
+      "end": 121.961,
+      "file": "33_Chapter_1.mp3"
+    },
+    "34": {
+      "id": 34,
+      "line": 36,
+      "speaker": "MARTA",
+      "text": "Ha dit «larves de mosca».",
+      "kind": "dialogue",
+      "start": 122.382,
+      "end": 125.262,
+      "file": "34_Chapter_1.mp3"
+    },
+    "35": {
+      "id": 35,
+      "line": 37,
+      "speaker": "IRENE",
+      "text": "(a PERE) Pot funcionar...",
+      "kind": "dialogue",
+      "start": 125.755,
+      "end": 126.875,
+      "file": "35_Chapter_1.mp3"
+    },
+    "36": {
+      "id": 36,
+      "line": 38,
+      "speaker": "SANTI",
+      "text": "No. No ha dit... (A IRENE:) Has dit «de mosca»?",
+      "kind": "dialogue",
+      "start": 127.299,
+      "end": 131.539,
+      "file": "36_Chapter_1.mp3"
+    },
+    "37": {
+      "id": 37,
+      "line": 41,
+      "speaker": "MARTA",
+      "text": "És clar que ha dit «de mosca».",
+      "kind": "dialogue",
+      "start": 132.083,
+      "end": 133.604,
+      "file": "37_Chapter_1.mp3"
+    },
+    "38": {
+      "id": 38,
+      "line": 42,
+      "speaker": "PERE",
+      "text": "De debò, si us plau...",
+      "kind": "dialogue",
+      "start": 134.071,
+      "end": 135.911,
+      "file": "38_Chapter_1.mp3"
+    },
+    "39": {
+      "id": 39,
+      "line": 43,
+      "speaker": "SANTI",
+      "text": "Has dit «de mosca».",
+      "kind": "dialogue",
+      "start": 136.321,
+      "end": 138.001,
+      "file": "39_Chapter_1.mp3"
+    },
+    "40": {
+      "id": 40,
+      "line": 44,
+      "speaker": "PERE",
+      "text": "Deixem-ho estar.",
+      "kind": "dialogue",
+      "start": 138.518,
+      "end": 140.838,
+      "file": "40_Chapter_1.mp3"
+    },
+    "41": {
+      "id": 41,
+      "line": 45,
+      "speaker": "IRENE",
+      "text": "Abans que vosaltres arribéssiu a l'empresa, l'any que hi vam entrar en Pere i jo, vam... Bé, ell va tenir una idea.",
+      "kind": "dialogue",
+      "start": 141.238,
+      "end": 148.601,
+      "file": "41_Chapter_1.mp3"
+    },
+    "42": {
+      "id": 42,
+      "line": 46,
+      "speaker": "PERE",
+      "text": "Va ser una bestiesa.",
+      "kind": "dialogue",
+      "start": 148.921,
+      "end": 150.841,
+      "file": "42_Chapter_1.mp3"
+    },
+    "43": {
+      "id": 43,
+      "line": 47,
+      "speaker": "IRENE",
+      "text": "Vam plantejar al consell d'administració... la possibilitat de desenvolupar un nou aliment infantil nutritiu, sa i assequible. Una cosa totalment nova, que no estigués basada en proteïna càrnica ni vegetal.",
+      "kind": "dialogue",
+      "start": 151.301,
+      "end": 164.101,
+      "file": "43_Chapter_1.mp3"
+    },
+    "44": {
+      "id": 44,
+      "line": 48,
+      "speaker": "SANTI",
+      "text": "Vale.",
+      "kind": "dialogue",
+      "start": 164.548,
+      "end": 165.828,
+      "file": "44_Chapter_1.mp3"
+    },
+    "45": {
+      "id": 45,
+      "line": 49,
+      "speaker": "MARTA",
+      "text": "Volíeu fer papilla de... mosques?",
+      "kind": "dialogue",
+      "start": 166.249,
+      "end": 169.609,
+      "file": "45_Chapter_1.mp3"
+    },
+    "46": {
+      "id": 46,
+      "line": 50,
+      "speaker": "IRENE",
+      "text": "De larves de mosca.",
+      "kind": "dialogue",
+      "start": 170.014,
+      "end": 171.694,
+      "file": "46_Chapter_1.mp3"
+    },
+    "47": {
+      "id": 47,
+      "line": 51,
+      "speaker": "MARTA",
+      "text": "Ja. Ja, ja, però de larves de mosca... que són mosques, oi?",
+      "kind": "dialogue",
+      "start": 172.133,
+      "end": 178.133,
+      "file": "47_Chapter_1.mp3"
+    },
+    "48": {
+      "id": 48,
+      "line": 52,
+      "speaker": "PERE",
+      "text": "Sí.",
+      "kind": "dialogue",
+      "start": 178.615,
+      "end": 180.135,
+      "file": "48_Chapter_1.mp3"
+    },
+    "49": {
+      "id": 49,
+      "line": 53,
+      "speaker": "MARTA",
+      "text": "Ah! És que tu dius «larves de mosca» com si fos una cosa totalment...",
+      "kind": "dialogue",
+      "start": 180.603,
+      "end": 186.203,
+      "file": "49_Chapter_1.mp3"
+    },
+    "50": {
+      "id": 50,
+      "line": 54,
+      "speaker": "PERE",
+      "text": "Hi ha l'ou de mosca, la larva de mosca, després la pupa i ja després quan li surten les ales...",
+      "kind": "dialogue",
+      "start": 186.719,
+      "end": 193.439,
+      "file": "50_Chapter_1.mp3"
+    },
+    "51": {
+      "id": 51,
+      "line": 55,
+      "speaker": "MARTA",
+      "text": "Ai, quin fastic.",
+      "kind": "dialogue",
+      "start": 193.958,
+      "end": 195.718,
+      "file": "51_Chapter_1.mp3"
+    },
+    "52": {
+      "id": 52,
+      "line": 56,
+      "speaker": "SANTI",
+      "text": "Per què sabeu tant sobre mosques?",
+      "kind": "dialogue",
+      "start": 196.208,
+      "end": 198.048,
+      "file": "52_Chapter_1.mp3"
+    },
+    "53": {
+      "id": 53,
+      "line": 57,
+      "speaker": "PERE",
+      "text": "El meu pare em portava a pescar els diumenges...",
+      "kind": "dialogue",
+      "start": 198.458,
+      "end": 201.178,
+      "file": "53_Chapter_1.mp3"
+    },
+    "54": {
+      "id": 54,
+      "line": 58,
+      "speaker": "IRENE",
+      "text": "No serien mosques del carrer, eh? La idea era escollir larves d'una espècie determinada, criar-les en un ambient hermètic, engreixar-les... i després enfornar-les i triturar-les per fer-ne farina. I ja està.",
+      "kind": "dialogue",
+      "start": 201.57,
+      "end": 215.01,
+      "file": "54_Chapter_1.mp3"
+    },
+    "55": {
+      "id": 55,
+      "line": 59,
+      "speaker": "MARTA",
+      "text": "Ja està.",
+      "kind": "dialogue",
+      "start": 215.444,
+      "end": 216.724,
+      "file": "55_Chapter_1.mp3"
+    },
+    "56": {
+      "id": 56,
+      "line": 60,
+      "speaker": "SANTI",
+      "text": "I de la «farina» fer-ne... menjar.",
+      "kind": "dialogue",
+      "start": 217.041,
+      "end": 220.561,
+      "file": "56_Chapter_1.mp3"
+    },
+    "57": {
+      "id": 57,
+      "line": 61,
+      "speaker": "IRENE",
+      "text": "Sí.",
+      "kind": "dialogue",
+      "start": 221.015,
+      "end": 221.815,
+      "file": "57_Chapter_1.mp3"
+    },
+    "58": {
+      "id": 58,
+      "line": 62,
+      "speaker": "MARTA",
+      "text": "Menjar per a nens, per a nens humans.",
+      "kind": "dialogue",
+      "start": 222.377,
+      "end": 225.257,
+      "file": "58_Chapter_1.mp3"
+    },
+    "59": {
+      "id": 59,
+      "line": 63,
+      "speaker": "IRENE",
+      "text": "Sí. En realitat, se li podrien donar més usos. Se'n podria fer pa o... pastissos. Se'n podria fer el que es volgués...",
+      "kind": "dialogue",
+      "start": 225.776,
+      "end": 236.176,
+      "file": "59_Chapter_1.mp3"
+    },
+    "60": {
+      "id": 60,
+      "line": 65,
+      "speaker": "PERE",
+      "text": "Aquesta és més o menys la cara que va posar en Domènech quan li vam explicar el projecte. Bàsicament ens va dir que ens ho traguéssim del cap... i que no en parléssim mai amb ningú.",
+      "kind": "dialogue",
+      "start": 236.751,
+      "end": 246.271,
+      "file": "60_Chapter_1.mp3"
+    },
+    "61": {
+      "id": 61,
+      "line": 66,
+      "speaker": "IRENE",
+      "text": "Però la idea és bona.",
+      "kind": "dialogue",
+      "start": 246.811,
+      "end": 248.491,
+      "file": "61_Chapter_1.mp3"
+    },
+    "62": {
+      "id": 62,
+      "line": 67,
+      "speaker": "PERE",
+      "text": "No, no és bona.",
+      "kind": "dialogue",
+      "start": 249.035,
+      "end": 250.795,
+      "file": "62_Chapter_1.mp3"
+    },
+    "63": {
+      "id": 63,
+      "line": 68,
+      "speaker": "IRENE",
+      "text": "És bona! I és molt més bona avui que fa sis anys... Quins són els dos grans reptes de l'alimentació infantil? Per una banda, la desnutrició i, per l'altra, l'obesitat.",
+      "kind": "dialogue",
+      "start": 251.285,
+      "end": 263.285,
+      "file": "63_Chapter_1.mp3"
+    },
+    "64": {
+      "id": 64,
+      "line": 69,
+      "speaker": "SANTI",
+      "text": "Sí.",
+      "kind": "dialogue",
+      "start": 263.696,
+      "end": 265.376,
+      "file": "64_Chapter_1.mp3"
+    },
+    "65": {
+      "id": 65,
+      "line": 70,
+      "speaker": "PERE",
+      "text": "Podem deixar-ho estar?",
+      "kind": "dialogue",
+      "start": 265.789,
+      "end": 267.069,
+      "file": "65_Chapter_1.mp3"
+    },
+    "66": {
+      "id": 66,
+      "line": 71,
+      "speaker": "IRENE",
+      "text": "Què passaria si poguéssim solucionar els dos problemes alhora?",
+      "kind": "dialogue",
+      "start": 267.464,
+      "end": 270.744,
+      "file": "66_Chapter_1.mp3"
+    },
+    "67": {
+      "id": 67,
+      "line": 72,
+      "speaker": "MARTA",
+      "text": "La idea... la idea no és bona, Irene. És terrible.",
+      "kind": "dialogue",
+      "start": 271.098,
+      "end": 275.018,
+      "file": "67_Chapter_1.mp3"
+    },
+    "68": {
+      "id": 68,
+      "line": 73,
+      "speaker": "IRENE",
+      "text": "Ja sé que...",
+      "kind": "dialogue",
+      "start": 275.568,
+      "end": 276.848,
+      "file": "68_Chapter_1.mp3"
+    },
+    "69": {
+      "id": 69,
+      "line": 74,
+      "speaker": "SANTI",
+      "text": "No és terrible, carinyo. Aquí això de menjar insectes no ho tenim gens per la mà... (a IRENE:) ...però potser en un altre lloc...",
+      "kind": "dialogue",
+      "start": 277.269,
+      "end": 284.658,
+      "file": "69_Chapter_1.mp3"
+    },
+    "70": {
+      "id": 70,
+      "line": 75,
+      "speaker": "MARTA",
+      "text": "Potser en un altre lloc. Potser a Sri Lanka! Però tu et penses que la teva germana alimentarà la seva filla amb puré de mosques?",
+      "kind": "dialogue",
+      "start": 285.086,
+      "end": 292.446,
+      "file": "70_Chapter_1.mp3"
+    },
+    "71": {
+      "id": 71,
+      "line": 77,
+      "speaker": "IRENE",
+      "text": "De larva de mosca.",
+      "kind": "dialogue",
+      "start": 292.952,
+      "end": 294.472,
+      "file": "71_Chapter_1.mp3"
+    },
+    "72": {
+      "id": 72,
+      "line": 78,
+      "speaker": "MARTA",
+      "text": "Irene...",
+      "kind": "dialogue",
+      "start": 294.862,
+      "end": 295.662,
+      "file": "72_Chapter_1.mp3"
+    },
+    "73": {
+      "id": 73,
+      "line": 79,
+      "speaker": "IRENE",
+      "text": "Pensa només en la relació qualitat-preu.",
+      "kind": "dialogue",
+      "start": 296.093,
+      "end": 298.653,
+      "file": "73_Chapter_1.mp3"
+    },
+    "74": {
+      "id": 74,
+      "line": 80,
+      "speaker": "MARTA",
+      "text": "Si us plau, Irene...",
+      "kind": "dialogue",
+      "start": 299.074,
+      "end": 300.434,
+      "file": "74_Chapter_1.mp3"
+    },
+    "75": {
+      "id": 75,
+      "line": 81,
+      "speaker": "IRENE",
+      "text": "Una mosca posa entre cent i cent-cinquanta ous al dia. Des del moment que neixen, triguen tres dies a arribar a l'estat de larva, que és... la fase ideal de maduració, el moment de ficar-les al forn.",
+      "kind": "dialogue",
+      "start": 300.775,
+      "end": 312.135,
+      "file": "75_Chapter_1.mp3"
+    },
+    "76": {
+      "id": 76,
+      "line": 82,
+      "speaker": "SANTI",
+      "text": "Ahà.",
+      "kind": "dialogue",
+      "start": 312.585,
+      "end": 313.465,
+      "file": "76_Chapter_1.mp3"
+    },
+    "77": {
+      "id": 77,
+      "line": 83,
+      "speaker": "IRENE",
+      "text": "La quantitat de proteïnes que hi ha en un gram de larva de mosca és... (a PERE:) ...què? Unes cent...",
+      "kind": "dialogue",
+      "start": 313.894,
+      "end": 321.711,
+      "file": "77_Chapter_1.mp3"
+    },
+    "78": {
+      "id": 78,
+      "line": 84,
+      "speaker": "PERE",
+      "text": "Cent-cinquanta vegades.",
+      "kind": "dialogue",
+      "start": 322.233,
+      "end": 324.233,
+      "file": "78_Chapter_1.mp3"
+    },
+    "79": {
+      "id": 79,
+      "line": 85,
+      "speaker": "IRENE",
+      "text": "Cent-cinquanta vegades superior a les d'un filet de vedella. Així que, en fi, és un aliment abundant, nutritiu i amb un cost de producció... revolucionàriament econòmic.",
+      "kind": "dialogue",
+      "start": 324.639,
+      "end": 336.319,
+      "file": "79_Chapter_1.mp3"
+    },
+    "80": {
+      "id": 80,
+      "line": 86,
+      "speaker": "SANTI",
+      "text": "Ja.",
+      "kind": "dialogue",
+      "start": 336.841,
+      "end": 337.801,
+      "file": "80_Chapter_1.mp3"
+    },
+    "81": {
+      "id": 81,
+      "line": 87,
+      "speaker": "MARTA",
+      "text": "Però...",
+      "kind": "dialogue",
+      "start": 338.255,
+      "end": 339.055,
+      "file": "81_Chapter_1.mp3"
+    },
+    "82": {
+      "id": 82,
+      "line": 88,
+      "speaker": "IRENE",
+      "text": "(a SANTI) Per no parlar del que suposa des del punt de vista mediambiental.",
+      "kind": "dialogue",
+      "start": 339.59,
+      "end": 343.43,
+      "file": "82_Chapter_1.mp3"
+    },
+    "83": {
+      "id": 83,
+      "line": 89,
+      "speaker": "MARTA",
+      "text": "Nois...",
+      "kind": "dialogue",
+      "start": 343.903,
+      "end": 345.423,
+      "file": "83_Chapter_1.mp3"
+    },
+    "84": {
+      "id": 84,
+      "line": 90,
+      "speaker": "IRENE",
+      "text": "Explica això del cicle d'alimentació i la transformació en biomassa.",
+      "kind": "dialogue",
+      "start": 345.944,
+      "end": 349.786,
+      "file": "84_Chapter_1.mp3"
+    },
+    "85": {
+      "id": 85,
+      "line": 91,
+      "speaker": "MARTA",
+      "text": "De debò...",
+      "kind": "dialogue",
+      "start": 350.179,
+      "end": 351.539,
+      "file": "85_Chapter_1.mp3"
+    },
+    "86": {
+      "id": 86,
+      "line": 92,
+      "speaker": "SANTI",
+      "text": "El què, el què, el què de la biomassa?",
+      "kind": "dialogue",
+      "start": 352.037,
+      "end": 354.597,
+      "file": "86_Chapter_1.mp3"
+    },
+    "87": {
+      "id": 87,
+      "line": 93,
+      "speaker": "IRENE",
+      "text": "És a dir... És que és boníssim! Les granges de porcs, per exemple, generen tones de residus que no poden aprofitar-se perquè contenen metalls pesats, microorganismes... tot això.",
+      "kind": "dialogue",
+      "start": 355.123,
+      "end": 365.764,
+      "file": "87_Chapter_1.mp3"
+    },
+    "88": {
+      "id": 88,
+      "line": 94,
+      "speaker": "SANTI",
+      "text": "Sí.",
+      "kind": "dialogue",
+      "start": 366.228,
+      "end": 367.668,
+      "file": "88_Chapter_1.mp3"
+    },
+    "89": {
+      "id": 89,
+      "line": 95,
+      "speaker": "IRENE",
+      "text": "Aleshores els grangers es veuen obligats a pagar per emmagatzemar o per incinerar aquests residus. Cosa que, per cert, és terriblement contaminant.",
+      "kind": "dialogue",
+      "start": 368.086,
+      "end": 376.966,
+      "file": "89_Chapter_1.mp3"
+    },
+    "90": {
+      "id": 90,
+      "line": 96,
+      "speaker": "SANTI",
+      "text": "Però, un moment, de quins residus estem parlant? Ossos? Ungles?",
+      "kind": "dialogue",
+      "start": 377.284,
+      "end": 381.844,
+      "file": "90_Chapter_1.mp3"
+    },
+    "91": {
+      "id": 91,
+      "line": 97,
+      "speaker": "IRENE",
+      "text": "Sí.",
+      "kind": "dialogue",
+      "start": 382.303,
+      "end": 382.783,
+      "file": "91_Chapter_1.mp3"
+    },
+    "92": {
+      "id": 92,
+      "line": 98,
+      "speaker": "PERE",
+      "text": "Ossos, ungles, fems, qualsevol cosa...",
+      "kind": "dialogue",
+      "start": 383.22,
+      "end": 387.22,
+      "file": "92_Chapter_1.mp3"
+    },
+    "93": {
+      "id": 93,
+      "line": 99,
+      "speaker": "IRENE",
+      "text": "El cas és que les larves de mosca poden alimentar-se d'aquests residus. I no només això...",
+      "kind": "dialogue",
+      "start": 387.716,
+      "end": 393.396,
+      "file": "93_Chapter_1.mp3"
+    },
+    "94": {
+      "id": 94,
+      "line": 100,
+      "speaker": "MARTA",
+      "text": "Hòstia.",
+      "kind": "dialogue",
+      "start": 393.832,
+      "end": 394.792,
+      "file": "94_Chapter_1.mp3"
+    },
+    "95": {
+      "id": 95,
+      "line": 101,
+      "speaker": "SANTI",
+      "text": "És a dir, esteu dient que les granges ens regalarien aquests residus i l'aliment de les nostres... mosques... ens sortira de franc.",
+      "kind": "dialogue",
+      "start": 395.246,
+      "end": 402.926,
+      "file": "95_Chapter_1.mp3"
+    },
+    "96": {
+      "id": 96,
+      "line": 102,
+      "speaker": "IRENE",
+      "text": "Probablement ens pagarien perquè ens els quedéssim.",
+      "kind": "dialogue",
+      "start": 403.347,
+      "end": 406.627,
+      "file": "96_Chapter_1.mp3"
+    },
+    "97": {
+      "id": 97,
+      "line": 103,
+      "speaker": "SANTI",
+      "text": "Uau.",
+      "kind": "dialogue",
+      "start": 407.007,
+      "end": 408.047,
+      "file": "97_Chapter_1.mp3"
+    },
+    "98": {
+      "id": 98,
+      "line": 104,
+      "speaker": "IRENE",
+      "text": "Però la cosa no acaba aquí... (A PERE:) Explica-ho tu! Explica!",
+      "kind": "dialogue",
+      "start": 408.473,
+      "end": 412.695,
+      "file": "98_Chapter_1.mp3"
+    },
+    "99": {
+      "id": 99,
+      "line": 105,
+      "speaker": "PERE",
+      "text": "És a dir... Les larves de mosca fan servir un sistema d'alimentació... únic: alliberen un compost químic que biotransforma els residus semiorgànics en un substrat ric i altíssim en nutrients, sobre el qual es pot tornar a cultivar.",
+      "kind": "dialogue",
+      "start": 413.155,
+      "end": 427.475,
+      "file": "99_Chapter_1.mp3"
+    },
+    "100": {
+      "id": 100,
+      "line": 106,
+      "speaker": "MARTA",
+      "text": "El que ve a ser una planta de compostatge.",
+      "kind": "dialogue",
+      "start": 427.97,
+      "end": 430.933,
+      "file": "100_Chapter_1.mp3"
+    },
+    "101": {
+      "id": 101,
+      "line": 107,
+      "speaker": "IRENE",
+      "text": "Exacte!",
+      "kind": "dialogue",
+      "start": 431.317,
+      "end": 432.437,
+      "file": "101_Chapter_1.mp3"
+    },
+    "102": {
+      "id": 102,
+      "line": 108,
+      "speaker": "MARTA",
+      "text": "Exacte...",
+      "kind": "dialogue",
+      "start": 432.94,
+      "end": 433.82,
+      "file": "102_Chapter_1.mp3"
+    },
+    "103": {
+      "id": 103,
+      "line": 109,
+      "speaker": "PERE",
+      "text": "Però a escala industrial. Cada granja de mosques podria produir centenars de quilos... tones de substrat net cada any. Estaríem parlant del primer aliment infantil... del primer aliment que jo sàpiga la producció del qual destrueix més residus dels que es generen.",
+      "kind": "dialogue",
+      "start": 434.38,
+      "end": 451.185,
+      "file": "103_Chapter_1.mp3"
+    },
+    "104": {
+      "id": 104,
+      "line": 111,
+      "speaker": "MARTA",
+      "text": "Ja.",
+      "kind": "dialogue",
+      "start": 451.627,
+      "end": 453.387,
+      "file": "104_Chapter_1.mp3"
+    },
+    "105": {
+      "id": 105,
+      "line": 113,
+      "speaker": "SANTI",
+      "text": "Un moment. (A PERE:) Això és... veritat?",
+      "kind": "dialogue",
+      "start": 453.798,
+      "end": 457.793,
+      "file": "105_Chapter_1.mp3"
+    },
+    "106": {
+      "id": 106,
+      "line": 114,
+      "speaker": "PERE",
+      "text": "En teoria, sí.",
+      "kind": "dialogue",
+      "start": 458.193,
+      "end": 460.193,
+      "file": "106_Chapter_1.mp3"
+    },
+    "107": {
+      "id": 107,
+      "line": 115,
+      "speaker": "SANTI",
+      "text": "En teoria! Però...?",
+      "kind": "dialogue",
+      "start": 460.573,
+      "end": 462.973,
+      "file": "107_Chapter_1.mp3"
+    },
+    "108": {
+      "id": 108,
+      "line": 116,
+      "speaker": "PERE",
+      "text": "S'haurien de... s'haurien de fer proves, però... Sí, suposo que sí.",
+      "kind": "dialogue",
+      "start": 463.293,
+      "end": 468.493,
+      "file": "108_Chapter_1.mp3"
+    },
+    "109": {
+      "id": 109,
+      "line": 117,
+      "speaker": "SANTI",
+      "text": "Hòstia, hòstia, hòstia, hòstia... (Apunta.) Com ho has dit? «El primer aliment... la producció del qual...».",
+      "kind": "dialogue",
+      "start": 468.939,
+      "end": 476.588,
+      "file": "109_Chapter_1.mp3"
+    },
+    "110": {
+      "id": 110,
+      "line": 118,
+      "speaker": "MARTA",
+      "text": "És veritat, és molt «sonor», però...",
+      "kind": "dialogue",
+      "start": 477.017,
+      "end": 480.058,
+      "file": "110_Chapter_1.mp3"
+    },
+    "111": {
+      "id": 111,
+      "line": 119,
+      "speaker": "SANTI",
+      "text": "No només dona als infants els nutrients que necessiten per créixer, sinó que neteja el planeta en el qual viuran. Això és...",
+      "kind": "dialogue",
+      "start": 480.494,
+      "end": 487.299,
+      "file": "111_Chapter_1.mp3"
+    },
+    "112": {
+      "id": 112,
+      "line": 120,
+      "speaker": "IRENE",
+      "text": "És canviar el món. És literalment canviar el món.",
+      "kind": "dialogue",
+      "start": 487.629,
+      "end": 491.709,
+      "file": "112_Chapter_1.mp3"
+    },
+    "113": {
+      "id": 113,
+      "line": 121,
+      "speaker": "SANTI",
+      "text": "Hòstia puta.",
+      "kind": "dialogue",
+      "start": 492.073,
+      "end": 493.753,
+      "file": "113_Chapter_1.mp3"
+    },
+    "114": {
+      "id": 114,
+      "line": 122,
+      "speaker": "MARTA",
+      "text": "D'acord, és collonut.",
+      "kind": "dialogue",
+      "start": 494.297,
+      "end": 497.017,
+      "file": "114_Chapter_1.mp3"
+    },
+    "115": {
+      "id": 115,
+      "line": 123,
+      "speaker": "SANTI",
+      "text": "És absolutament collonut!",
+      "kind": "dialogue",
+      "start": 497.435,
+      "end": 499.515,
+      "file": "115_Chapter_1.mp3"
+    },
+    "116": {
+      "id": 116,
+      "line": 124,
+      "speaker": "IRENE",
+      "text": "Doncs l'imbècil d'en Domènech no ho va voler ni escoltar. Va dir que era impossible...",
+      "kind": "dialogue",
+      "start": 499.972,
+      "end": 505.092,
+      "file": "116_Chapter_1.mp3"
+    },
+    "117": {
+      "id": 117,
+      "line": 125,
+      "speaker": "MARTA",
+      "text": "És que, pensem-hi un moment, no pot ser tan fàcil.",
+      "kind": "dialogue",
+      "start": 505.513,
+      "end": 509.524,
+      "file": "117_Chapter_1.mp3"
+    }
+  }
+}
